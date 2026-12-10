@@ -45,10 +45,10 @@ VALIDATE $? "Downloaded and extracted catalogue code"
 npm install 
 VALIDATE $? "Installing dependencies"
 
-cp $SCRIPT_DIR/catalogue.service /etc/systemd/system/catalogue.service
+cp /D/DevOps/shell-practice/catalogue.service /etc/systemd/system/catalogue.service
 VALIDATE $? "Created systemctl service"
 
-cp $SCRIPT_DIR/mongo.repo /etc/yum.repos.d/mongo.repo
+cp /D/DevOps/shell-practice/mongo.repo /etc/yum.repos.d/mongo.repo
 VALIDATE $? "Added Mongo repo" 
 
 dnf install mongodb-mongosh -y 
