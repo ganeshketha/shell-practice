@@ -54,7 +54,7 @@ VALIDATE $? "Added Mongo repo"
 dnf install mongodb-mongosh -y 
 VALIDATE $? "Installed MongoDB client"
 
-INDEX=$(mongosh --host mongodb.daws90s.shop --eval 'db.getMongo().getDBNames().indexOf("catalogue")')
+INDEX=$(mongosh --host mongodb.ganesh.sbs --eval 'db.getMongo().getDBNames().indexOf("catalogue")')
 
 if [ $INDEX -lt 0 ]; then
     mongosh --host mongodb.daws90s.shop </app/db/master-data.js 
