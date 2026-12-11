@@ -33,9 +33,11 @@ VALIDATE $? "Downloaded and extracted frontend code"
 rm -rf /etc/nginx/nginx.conf
 VALIDATE $? "Removed Default conf"
 
-cp /D/DevOps/shell-practice/nginx.conf /etc/nginx/nginx.conf
+cp /root/shell-practice/nginx.conf /etc/nginx/nginx.conf
 VALIDATE $? "Copied roboshop nginx conf"
 
 systemctl restart nginx
 systemctl enable nginx 
 VALIDATE $? "Enabled and restarted nginx"
+
+# ganesh

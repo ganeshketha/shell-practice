@@ -45,10 +45,10 @@ VALIDATE $? "Downloaded and extracted catalogue code"
 npm install 
 VALIDATE $? "Installing dependencies"
 
-cp /D/DevOps/shell-practice/catalogue.service /etc/systemd/system/catalogue.service
+cp /root/shell-practice/catalogue.service /etc/systemd/system/catalogue.service
 VALIDATE $? "Created systemctl service"
 
-cp /D/DevOps/shell-practice/mongo.repo /etc/yum.repos.d/mongo.repo
+cp /root/shell-practice/mongo.repo /etc/yum.repos.d/mongo.repo
 VALIDATE $? "Added Mongo repo" 
 
 dnf install mongodb-mongosh -y 
@@ -66,3 +66,5 @@ fi
 systemctl enable catalogue 
 systemctl restart catalogue 
 VALIDATE $? "Restarting catalogue"
+
+# ganesh
